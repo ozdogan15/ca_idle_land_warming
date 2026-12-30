@@ -1,0 +1,134 @@
+per_10_points_both                                             0.183 +- 0.038  n=1160, 79 stations
+per_10_points_cimis                                            0.284 +- 0.071  n=528, 37 stations
+group_cimis_-15_0                                              0.064 [-0.017, 0.160]  n=78, 37 stations
+group_cimis_0_5                                               -0.021 [-0.102, 0.061]  n=299, 37 stations
+group_cimis_5_10                                               0.268 [0.014, 0.526]  n=96, 30 stations
+group_cimis_10_15                                              0.463 [0.209, 0.695]  n=36, 14 stations
+group_cimis_15_60                                              0.385 [0.173, 0.640]  n=19, 9 stations
+outside_panel_cimis                                            4.000
+per_10_points_noaa                                             0.121 +- 0.041  n=632, 42 stations
+group_noaa_-15_0                                               0.064 [-0.002, 0.132]  n=100, 42 stations
+group_noaa_0_5                                                -0.018 [-0.083, 0.046]  n=356, 42 stations
+group_noaa_5_10                                               -0.006 [-0.175, 0.136]  n=111, 34 stations
+group_noaa_10_15                                               0.165 [0.022, 0.343]  n=42, 18 stations
+group_noaa_15_60                                               0.292 [0.092, 0.647]  n=23, 10 stations
+outside_panel_noaa                                             0.000
+
+Idled summers (at least 10 points above baseline) minus baseline
+idled_tmax_5km_A                                               0.899 [0.584, 1.220], 51 stations
+idled_tmax_5km_A_p                                             0.010
+idled_tmax_5km_B                                               0.308 [0.156, 0.486], 51 stations
+idled_tmax_5km_B_p                                             0.003
+idled_tmax_5km_C                                               0.376 [0.189, 0.577], 51 stations
+idled_tmax_5km_C_p                                             0.003
+idled_tmax_15km_A                                              1.108 [0.859, 1.348], 34 stations
+idled_tmax_15km_A_p                                            0.003
+idled_tmax_15km_B                                              0.283 [0.142, 0.431], 34 stations
+idled_tmax_15km_B_p                                            0.003
+idled_tmax_15km_C                                              0.431 [0.267, 0.589], 34 stations
+idled_tmax_15km_C_p                                            0.007
+idled_tmax_25km_A                                              1.095 [0.799, 1.362], 30 stations
+idled_tmax_25km_A_p                                            0.007
+idled_tmax_25km_B                                              0.386 [0.209, 0.545], 30 stations
+idled_tmax_25km_B_p                                            0.003
+idled_tmax_25km_C                                              0.501 [0.289, 0.692], 30 stations
+idled_tmax_25km_C_p                                            0.007
+idled_tmin_5km_A                                               0.528 [0.278, 0.773], 49 stations
+idled_tmin_5km_A_p                                             0.236
+idled_tmin_5km_B                                               0.084 [-0.051, 0.233], 49 stations
+idled_tmin_5km_B_p                                             0.405
+idled_tmin_5km_C                                               0.028 [-0.108, 0.158], 49 stations
+idled_tmin_5km_C_p                                             0.718
+idled_tmin_15km_A                                              0.820 [0.606, 1.064], 33 stations
+idled_tmin_15km_A_p                                            0.013
+idled_tmin_15km_B                                              0.230 [0.080, 0.381], 33 stations
+idled_tmin_15km_B_p                                            0.023
+idled_tmin_15km_C                                              0.251 [0.046, 0.456], 33 stations
+idled_tmin_15km_C_p                                            0.010
+idled_tmin_25km_A                                              0.621 [0.379, 0.834], 29 stations
+idled_tmin_25km_A_p                                            0.080
+idled_tmin_25km_B                                              0.156 [-0.049, 0.371], 29 stations
+idled_tmin_25km_B_p                                            0.223
+idled_tmin_25km_C                                              0.300 [0.089, 0.509], 29 stations
+idled_tmin_25km_C_p                                            0.053
+stations_with_baseline                                        79.000
+idled_2015                                                     0.121, 26 stations
+idled_without_2015                                             0.328
+
+By amount of idling above the baseline, and subsets
+dose_5_10_B                                                    0.142 [0.002, 0.297], 64 stations
+dose_10_15_B                                                   0.286 [0.129, 0.463], 32 stations
+dose_15_25_B                                                   0.336 [0.088, 0.557], 17 stations
+dose_25_100_B                                                  0.404 [0.052, 0.749], 5 stations
+dose_5_10_C                                                    0.155 [-0.027, 0.346], 64 stations
+dose_10_15_C                                                   0.423 [0.246, 0.601], 32 stations
+dose_15_25_C                                                   0.377 [0.059, 0.679], 17 stations
+dose_25_100_C                                                  0.521 [0.276, 0.860], 5 stations
+subset_cimis                                                   0.450 [0.272, 0.632], 15 stations
+subset_noaa                                                    0.152 [-0.042, 0.357], 19 stations
+subset_north                                                   0.348 [0.207, 0.515], 15 stations
+subset_south                                                   0.232 [0.004, 0.452], 19 stations
+subset_2008_16                                                 0.330 [0.128, 0.535], 29 stations
+subset_2017_24                                                 0.235 [0.053, 0.442], 24 stations
+subset_without_2015                                            0.328 [0.174, 0.479], 30 stations
+subset_without_2022                                            0.300 [0.156, 0.455], 33 stations
+
+Idled spells between summers of low idling
+spell_before_to_during                                         0.384 [0.185, 0.581], 25 stations
+spell_during_to_after                                         -0.372 [-0.519, -0.233], 25 stations
+spell_effect                                                   0.378 [0.230, 0.544], 25 stations
+spell_effect_p                                                 0.004
+
+Each network alone (weather from that network only)
+idled_noaa_5km_B                                              -0.003 [-0.165, 0.157], 24 stations
+idled_noaa_5km_B_p                                             0.977
+spell_noaa_5km_B                                               0.001 [-0.209, 0.219], 14 stations
+spell_noaa_5km_B_p                                             0.997
+idled_noaa_5km_C                                               0.187 [-0.035, 0.412], 24 stations
+idled_noaa_5km_C_p                                             0.528
+spell_noaa_5km_C                                               0.177 [-0.069, 0.439], 14 stations
+spell_noaa_5km_C_p                                             0.445
+idled_noaa_15km_B                                              0.019 [-0.173, 0.208], 19 stations
+idled_noaa_15km_B_p                                            0.834
+spell_noaa_15km_B                                              0.096 [-0.138, 0.309], 14 stations
+spell_noaa_15km_B_p                                            0.468
+idled_noaa_15km_C                                              0.295 [0.069, 0.502], 19 stations
+idled_noaa_15km_C_p                                            0.216
+spell_noaa_15km_C                                              0.407 [0.200, 0.598], 14 stations
+spell_noaa_15km_C_p                                            0.017
+idled_noaa_25km_B                                              0.219 [-0.017, 0.453], 18 stations
+idled_noaa_25km_B_p                                            0.110
+spell_noaa_25km_B                                              0.353 [0.155, 0.550], 15 stations
+spell_noaa_25km_B_p                                            0.017
+idled_noaa_25km_C                                              0.387 [0.105, 0.627], 18 stations
+idled_noaa_25km_C_p                                            0.130
+spell_noaa_25km_C                                              0.390 [0.117, 0.659], 15 stations
+spell_noaa_25km_C_p                                            0.076
+idled_cimis_5km_B                                              0.492 [0.263, 0.737], 27 stations
+idled_cimis_5km_B_p                                            0.003
+spell_cimis_5km_B                                              0.175 [0.033, 0.316], 15 stations
+spell_cimis_5km_B_p                                            0.189
+idled_cimis_5km_C                                              0.544 [0.284, 0.851], 27 stations
+idled_cimis_5km_C_p                                            0.003
+spell_cimis_5km_C                                              0.372 [0.154, 0.600], 15 stations
+spell_cimis_5km_C_p                                            0.010
+idled_cimis_15km_B                                             0.507 [0.329, 0.668], 15 stations
+idled_cimis_15km_B_p                                           0.007
+spell_cimis_15km_B                                             0.554 [0.345, 0.795], 11 stations
+spell_cimis_15km_B_p                                           0.003
+idled_cimis_15km_C                                             0.602 [0.394, 0.820], 15 stations
+idled_cimis_15km_C_p                                           0.013
+spell_cimis_15km_C                                             0.597 [0.293, 0.919], 11 stations
+spell_cimis_15km_C_p                                           0.007
+idled_cimis_25km_B                                             0.491 [0.271, 0.723], 12 stations
+idled_cimis_25km_B_p                                           0.013
+spell_cimis_25km_B                                             0.446 [0.234, 0.669], 9 stations
+spell_cimis_25km_B_p                                           0.043
+idled_cimis_25km_C                                             0.672 [0.374, 0.993], 12 stations
+idled_cimis_25km_C_p                                           0.003
+spell_cimis_25km_C                                             0.520 [0.144, 0.960], 9 stations
+spell_cimis_25km_C_p                                           0.027
+
+Slope of figure 1 with the weather of one network only, estimated again in every resample
+per_10_points_own_weather_cimis                                0.270 +- 0.086
+per_10_points_own_weather_noaa                                 0.063 +- 0.050

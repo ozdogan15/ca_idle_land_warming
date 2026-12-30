@@ -1,0 +1,41 @@
+Observed change in idling, 2019 to 2022, cells with more than half farmland
+median_rise_points                                             3.204
+share_rising_over_20_points                                    0.132
+largest_rise_points                                           58.998
+
+Implied warming
+largest_warming_15km                                           1.021 +- 0.262
+share_below_0.1C                                               0.643
+share_above_0.4C                                               0.110
+largest_warming_10km                                           1.032 +- 0.303
+largest_warming_25km                                           1.323 +- 0.274
+largest_warming_noaa                                           0.563 +- 0.305
+largest_warming_cimis                                          1.825 +- 0.441
+fallow_20_percent                                              0.346 [0.169, 0.523]
+fallow_20_percent_noaa                                         0.191
+fallow_20_percent_cimis                                        0.619
+
+Surface energy balance where cells switch between cropped and idle (after Lee et al. 2011)
+albedo_cropped                                                 0.186
+albedo_idle                                                    0.194
+latent_heat_cropped                                          132.137
+latent_heat_idle                                              49.596
+satellite_surface_warming                                      2.685
+predicted_surface_warming                                      2.675
+predicted_if_idle_is_smoother                                  5.932
+
+Heat budget of the afternoon mixed layer, per 100 points idled (table S9)
+et_fall_mm                                                   416.375
+et_fall_over_field_swap                                        1.557
+irrigated_share_of_land_within_15km                            0.508
+budget_540m_warming                                            1.070 [0.803, 1.606]
+budget_540m_vapor                                             -0.076
+budget_650m_warming                                            0.889 [0.667, 1.334]
+budget_650m_vapor                                             -0.063
+budget_1000m_warming                                           0.578 [0.434, 0.867]
+budget_1000m_vapor                                            -0.041
+share_of_drying_explained                                      0.097
+
+Heavily minus lightly irrigated places against yearly idling (after Bonfils and Lobell 2007)
+heavy_minus_light_prism                                        0.719 +- 1.465
+heavy_minus_light_stations                                     0.348 +- 0.927

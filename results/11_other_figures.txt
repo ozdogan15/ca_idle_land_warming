@@ -1,0 +1,2 @@
+figure_S2_outside_panel_cimis                                  2.000
+figure_S2_outside_panel_noaa                                   0.000

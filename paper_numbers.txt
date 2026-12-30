@@ -1,0 +1,274 @@
+# where | results file : key | value as printed in the paper (value ± error, or value [low, high]) | factor to printed units
+# --- main text
+3.1 idle share 2011 | 06 : valley_idle_2011 | 12 | 100
+3.1 idle share 2023 | 06 : valley_idle_2023 | 13 | 100
+3.1 idle share 2019 | 06 : valley_idle_2019 | 13 | 100
+3.1 idle share 2015 | 06 : valley_idle_2015 | 19 | 100
+3.1 idle share 2022 | 06 : valley_idle_2022 | 21 | 100
+3.1 median increase 2019-2022 | 08 : median_rise_points | 3
+3.1 farmland above 20 points | 08 : share_rising_over_20_points | 13 | 100
+~ 3.1 own baseline, both networks | 05 : per_10_points_both | 0.18 ± 0.04
+3.1 variation explained, CIMIS | 01 : r2_cimis | 3.5 | 100
+3.1 variation explained, NOAA | 01 : r2_noaa | 0.9 | 100
+2.2 smallest idle share | 01 : idle_share_min | 3 | 100
+2.2 largest idle share | 01 : idle_share_max | 62 | 100
+Fig 1 points outside panel | 05 : outside_panel_cimis | 4
+Table 1 daily maximum | 01 : tmax | 1.73 ± 0.44 [0.85, 2.61]
+Table 1 daily minimum | 01 : tmin | 0.79 ± 0.63 [-0.46, 2.03]
+Table 1 following year | 01 : next_year | 0.05 ± 0.44 [-0.83, 0.92]
+Table 1 17 years earlier | 09 : offset_17 | -0.12 ± 0.39 [-0.89, 0.65]
+Table 1 CIMIS | 01 : cimis | 3.09 ± 0.75 [1.61, 4.58]
+Table 1 NOAA | 01 : noaa | 0.95 ± 0.52 [-0.08, 1.98]
+Table 1 2008-2016 | 01 : 2008_16 | 1.50 ± 0.62 [0.27, 2.73]
+Table 1 2017-2024 | 01 : 2017_24 | 2.06 ± 0.51 [1.05, 3.07]
+Table 1 idling rises | 01 : idling_rises | 2.73 ± 0.53 [1.67, 3.78]
+Table 1 idling falls | 01 : idling_falls | 1.93 ± 0.48 [0.98, 2.88]
+Table 1 hottest 10 days | 01 : hottest_10_days | 1.94 ± 0.56 [0.83, 3.06]
+Table 1 days at 38 C | 01 : days_38C | 14.84 ± 7.28 [0.35, 29.34]
+Table 1 vapor pressure | 01 : vapor_cimis | -0.37 ± 0.11 [-0.59, -0.15]
+3.1 leave one year out, low | 01 : drop_a_year_min | 1.50
+3.1 leave one year out, high | 01 : drop_a_year_max | 1.89
+3.1 leave one station out, low | 01 : drop_a_station_min | 1.62
+3.1 leave one station out, high | 01 : drop_a_station_max | 1.95
+3.1 without 2022 | 01 : without_2022 | 1.67 ± 0.53
+3.1 information from 2022 | 01 : information_share_2022 | 25 | 100
+3.1 strict CIMIS flags | 01 : strict_flags | 1.41 ± 0.41
+3.1 all mapped cropland | 01 : all_mapped_cropland | 1.95 ± 0.49
+~ 3.1 idled spell | 05 : spell_effect | 0.38 [0.23, 0.54]
+3.1 average days at 38 C | 01 : mean_days_38C | 18
+3.2 evaporation April | 03 : et_lost_4 | 9
+3.2 evaporation July | 03 : et_lost_7 | 103
+3.2 evaporation August | 03 : et_lost_8 | 88
+3.2 April | 03 : month_4 | -0.41 ± 0.43
+3.2 June | 03 : month_6 | 0.66 ± 0.44
+3.2 July | 03 : month_7 | 2.16 ± 0.55
+3.2 August | 03 : month_8 | 2.10 ± 0.53
+3.2 September | 03 : month_9 | 1.55 ± 0.45
+3.2 hour ending 4 pm | 03 : hour_16_temperature | 2.85 ± 0.70
+3.2 hour of largest warming | 03 : hour_of_peak_temperature | 16
+3.2 vapor pressure 5 pm | 03 : hour_17_vapor | -0.65 ± 0.16 [-0.97, -0.33]
+3.2 hour of largest drying | 03 : hour_of_peak_drying | 17
+Table 2 rangeland | 02 : add_rangeland | 1.68 ± 0.44
+Table 2 rainfall | 02 : add_rain | 1.76 ± 0.44
+Table 2 ERA5-Land | 02 : add_reanalysis | 1.78 ± 0.45
+Table 2 remaining crops | 02 : add_remaining_crops | 1.38 ± 0.45
+Table 2 all | 02 : add_all | 1.43 ± 0.45
+Table 2 all, 2017-2024 | 02 : add_all_2017_24 | 1.07 ± 0.73
+Table 2 greenness of all cropland | 02 : add_all_greenness | -0.05 ± 0.84
+Table 2 66 stations | 02 : never_idled_stations | 1.67 ± 0.56
+Table 2 66 stations, control | 02 : add_never_idled_greenness | 1.22 ± 0.58
+Table 2 PRISM | 02 : prism_idle | 1.65 ± 0.30
+Table 2 PRISM, control | 02 : prism_add_never_idled | 1.51 ± 0.27
+3.3 surface temperature, all cropland | 02 : lst_all_cropland | 17.8 ± 1.2
+3.3 surface temperature, never idled | 02 : lst_never_idled | 11.7 ± 1.3
+3.4 NOAA 2008-2016 | 01 : noaa_2008_16 | 0.10 ± 0.73
+3.4 documented changes | 04 : documented_changes | 20
+3.4 stations with documented changes | 04 : documented_change_stations | 13
+3.4 split at documented changes | 04 : split_documented_noaa | 0.84 ± 0.48
+3.4 split at jumps | 04 : split_jumps_noaa | 1.45 ± 0.42
+3.4 NOAA jumps | 04 : noaa_jumps | 32
+3.4 jumps near a documented change | 04 : noaa_jumps_near_documented_change | 4
+3.5 below 0.1 C | 08 : share_below_0.1C | 64 | 100
+3.5 above 0.4 C | 08 : share_above_0.4C | 11 | 100
+3.5 largest warming | 08 : largest_warming_15km | 1.0 ± 0.3
+3.5 largest warming, NOAA | 08 : largest_warming_noaa | 0.6
+3.5 largest warming, CIMIS | 08 : largest_warming_cimis | 1.8
+3.5 latent heat, cropped | 08 : latent_heat_cropped | 132
+3.5 latent heat, idle | 08 : latent_heat_idle | 50
+3.5 surface warming, satellite | 08 : satellite_surface_warming | 2.7
+3.5 surface warming, predicted | 08 : predicted_surface_warming | 2.7
+3.5 drying explained (one tenth) | 08 : share_of_drying_explained | 10 | 100
+4 per 100% of all land | 02 : per_100_points_of_all_land | 2.8 [1.3, 4.3]
+4 fallowing 20% | 08 : fallow_20_percent | 0.35 [0.17, 0.52]
+4 fallowing 20%, NOAA | 08 : fallow_20_percent_noaa | 0.2
+4 fallowing 20%, CIMIS | 08 : fallow_20_percent_cimis | 0.6
+# --- supplement
+S1 orchards as cropped | 01 : orchards_as_cropped | 1.69 ± 0.50
+S1 base 1 of 17 | 01 : base_n1 | 1.72
+S1 base 2 of 17 (lowest) | 01 : base_n2 | 1.71
+S1 base 9 of 17 (highest) | 01 : base_n9 | 2.04
+S1 base from other years | 01 : base_other3 | 1.74 ± 0.44
+S1 green in April | 02 : idle_green_in_april | 1.64 ± 0.94
+S1 not green in April | 02 : idle_bare_in_april | 1.74 ± 0.45
+S1 cropland layer agreement, low | 10 : cdl_agreement_min | 78 | 100
+S1 cropland layer agreement, high | 10 : cdl_agreement_max | 83 | 100
+S1 cropland layer fallow, low | 10 : cdl_fallow_among_mapped_idle_min | 16 | 100
+S1 cropland layer fallow, high | 10 : cdl_fallow_among_mapped_idle_max | 49 | 100
+Table S1 NASA 2015 agreement | 10 : nasa_2015_agreement | 92 | 100
+Table S1 NASA 2015 found | 10 : nasa_2015_found | 83 | 100
+Table S1 NASA 2015 correct | 10 : nasa_2015_correct | 89 | 100
+Table S1 NASA 2011 agreement | 10 : nasa_2011_agreement | 94 | 100
+Table S1 NASA 2011 found | 10 : nasa_2011_found | 89 | 100
+Table S1 NASA 2011 correct | 10 : nasa_2011_correct | 84 | 100
+Table S1 state 2014 agreement | 10 : state_2014_agreement | 91 | 100
+Table S1 state 2014 found | 10 : state_2014_found | 89 | 100
+Table S1 state 2014 correct | 10 : state_2014_correct | 67 | 100
+Table S1 state 2022 agreement | 10 : state_2022_agreement | 91 | 100
+Table S1 state 2022 found | 10 : state_2022_found | 87 | 100
+Table S1 state 2022 correct | 10 : state_2022_correct | 73 | 100
+S2 strict flags, CIMIS | 01 : strict_flags_cimis | 2.25 ± 0.62
+~ S2 permutation p | 01 : permutation_p | 0.001
+S2 without droughts | 01 : without_droughts | 1.56 ± 0.76
+S2 north | 01 : north | 2.41 ± 0.66
+S2 south | 01 : south | 1.28 ± 0.60
+S2 errors shared within years | 01 : se_shared_within_year | 0.49
+S2 station trends | 01 : S7_all_trends | 2.03 ± 0.40
+S2 gradients | 01 : gradients | 1.45 ± 0.43
+S2 2011 to 2014 | 01 : change_2011_2014 | 2.18 ± 0.78
+S2 2011 to 2015 | 01 : change_2011_2015 | -0.57 ± 0.97
+S2 2019 to 2022 | 01 : change_2019_2022 | 2.28 ± 0.65
+S2 switching pixels | 03 : switching_cells | 1873
+S2 variation, relative water use | 02 : r2_relative_water_use | 4.0 | 100
+S2 variation, idling | 02 : r2_idle | 1.8 | 100
+S2 stations with a baseline | 05 : stations_with_baseline | 79
+S2 idled in 2015 | 05 : idled_2015 | 0.12
+S2 without 2015 | 05 : idled_without_2015 | 0.33
+Table S2 14 | 09 : offset_14 | 0.58 ± 0.54
+Table S2 15 | 09 : offset_15 | 0.56 ± 0.38
+Table S2 16 | 09 : offset_16 | 0.41 ± 0.38
+Table S2 18 | 09 : offset_18 | -0.44 ± 0.40
+Table S2 19 | 09 : offset_19 | -0.08 ± 0.45
+Table S2 20 | 09 : offset_20 | -0.35 ± 0.48
+Table S2 14, trends | 09 : offset_14_trends | 0.67 ± 0.56
+Table S2 15, trends | 09 : offset_15_trends | 0.47 ± 0.42
+Table S2 16, trends | 09 : offset_16_trends | 0.12 ± 0.40
+Table S2 17, trends | 09 : offset_17_trends | -0.30 ± 0.36
+Table S2 18, trends | 09 : offset_18_trends | -0.34 ± 0.40
+Table S2 19, trends | 09 : offset_19_trends | 0.12 ± 0.45
+Table S2 20, trends | 09 : offset_20_trends | -0.13 ± 0.53
+~ Table S3 both, idled | 05 : idled_tmax_15km_B | 0.28 [0.14, 0.43]
+~ Table S3 both, idled, p | 05 : idled_tmax_15km_B_p | 0.003
+~ Table S3 both, spell, p | 05 : spell_effect_p | 0.004
+~ Table S3 CIMIS, idled | 05 : idled_cimis_15km_B | 0.51 [0.33, 0.67]
+~ Table S3 CIMIS, idled, p | 05 : idled_cimis_15km_B_p | 0.007
+~ Table S3 CIMIS, spell | 05 : spell_cimis_15km_B | 0.55 [0.34, 0.79]
+~ Table S3 CIMIS, spell, p | 05 : spell_cimis_15km_B_p | 0.003
+~ Table S3 NOAA, idled | 05 : idled_noaa_15km_B | 0.02 [-0.17, 0.21]
+~ Table S3 NOAA, idled, p | 05 : idled_noaa_15km_B_p | 0.83
+~ Table S3 NOAA, spell | 05 : spell_noaa_15km_B | 0.10 [-0.14, 0.31]
+~ Table S3 NOAA, spell, p | 05 : spell_noaa_15km_B_p | 0.47
+Fig S2 points outside panel | 11 : figure_S2_outside_panel_cimis | 2
+Table S4 April CIMIS | 03 : month_4_cimis | 0.54 ± 0.76
+Table S4 May CIMIS | 03 : month_5_cimis | 1.70 ± 0.93
+Table S4 June CIMIS | 03 : month_6_cimis | 2.03 ± 0.85
+Table S4 July CIMIS | 03 : month_7_cimis | 2.89 ± 0.80
+Table S4 August CIMIS | 03 : month_8_cimis | 3.78 ± 0.83
+Table S4 September CIMIS | 03 : month_9_cimis | 2.77 ± 0.69
+Table S4 October CIMIS | 03 : month_10_cimis | 2.54 ± 0.74
+Table S4 April NOAA | 03 : month_4_noaa | -0.94 ± 0.53
+Table S4 May NOAA | 03 : month_5_noaa | -0.50 ± 0.70
+Table S4 June NOAA | 03 : month_6_noaa | -0.11 ± 0.52
+Table S4 July NOAA | 03 : month_7_noaa | 1.76 ± 0.70
+Table S4 August NOAA | 03 : month_8_noaa | 1.15 ± 0.65
+Table S4 September NOAA | 03 : month_9_noaa | 0.85 ± 0.51
+Table S4 October NOAA | 03 : month_10_noaa | 0.16 ± 0.64
+Table S5 May | 03 : month_5 | 0.29 ± 0.61
+Table S5 October | 03 : month_10 | 1.01 ± 0.50
+Table S5 April, rangeland | 03 : S5_4_rangeland | -0.38 ± 0.43
+Table S5 May, rangeland | 03 : S5_5_rangeland | 0.36 ± 0.61
+Table S5 June, rangeland | 03 : S5_6_rangeland | 0.65 ± 0.44
+Table S5 July, rangeland | 03 : S5_7_rangeland | 2.13 ± 0.55
+Table S5 August, rangeland | 03 : S5_8_rangeland | 2.09 ± 0.54
+Table S5 September, rangeland | 03 : S5_9_rangeland | 1.55 ± 0.45
+Table S5 October, rangeland | 03 : S5_10_rangeland | 1.00 ± 0.51
+Table S5 April, all | 03 : S5_4_all | -0.32 ± 0.45
+Table S5 May, all | 03 : S5_5_all | 0.37 ± 0.60
+Table S5 June, all | 03 : S5_6_all | 0.64 ± 0.44
+Table S5 July, all | 03 : S5_7_all | 2.16 ± 0.55
+Table S5 August, all | 03 : S5_8_all | 2.08 ± 0.53
+Table S5 September, all | 03 : S5_9_all | 1.53 ± 0.43
+Table S5 October, all | 03 : S5_10_all | 0.98 ± 0.50
+S3 upwind | 01 : upwind_only | 0.33 ± 0.42
+S3 daily wind 15 km | wind : upwind 15 km, same year | 0.18 ± 0.25
+S3 daily wind 25 km | wind : upwind 25 km, same year | 0.52 ± 0.28
+S3 center within 10 km | 07 : stations_more0-10 | 0.31 ± 0.13
+S3 stations within 10 km | 07 : stations_within_10km_count | 14
+Table S6 5 km, 71 stations | 02 : S6_5_fixed | 1.06 ± 0.40
+Table S6 10 km | 02 : S6_10_all | 1.39 ± 0.42
+Table S6 15 km | 02 : S6_15_all | 1.72 ± 0.44
+Table S6 20 km | 02 : S6_20_all | 2.29 ± 0.52
+Table S6 25 km | 02 : S6_25_all | 2.50 ± 0.58
+Table S6 40 km | 02 : S6_40_all | 4.23 ± 0.94
+Table S6 60 km | 02 : S6_60_all | 5.65 ± 1.38
+Table S6 10 km, 71 stations | 02 : S6_10_fixed | 1.47 ± 0.48
+Table S6 15 km, 71 stations | 02 : S6_15_fixed | 1.84 ± 0.47
+Table S6 20 km, 71 stations | 02 : S6_20_fixed | 2.40 ± 0.59
+Table S6 25 km, 71 stations | 02 : S6_25_fixed | 2.69 ± 0.67
+Table S6 40 km, 71 stations | 02 : S6_40_fixed | 4.57 ± 1.06
+Table S6 60 km, 71 stations | 02 : S6_60_fixed | 6.41 ± 1.44
+Table S6 10 km, next year | 02 : S6_10_next | 0.01 ± 0.35
+Table S6 15 km, next year | 02 : S6_15_next | 0.01 ± 0.44
+Table S6 20 km, next year | 02 : S6_20_next | 0.13 ± 0.63
+Table S6 25 km, next year | 02 : S6_25_next | 0.05 ± 0.72
+Table S6 40 km, next year | 02 : S6_40_next | 0.48 ± 1.02
+Table S6 60 km, next year | 02 : S6_60_next | 0.12 ± 1.60
+Table S6 10 km, per swing | 02 : S6_10_per_swing | 0.06
+Table S6 15 km, per swing | 02 : S6_15_per_swing | 0.06
+Table S6 20 km, per swing | 02 : S6_20_per_swing | 0.07
+Table S6 25 km, per swing | 02 : S6_25_per_swing | 0.07
+Table S6 40 km, per swing | 02 : S6_40_per_swing | 0.08
+Table S6 60 km, per swing | 02 : S6_60_per_swing | 0.07
+Fig S5 PRISM cells | 07 : prism_cells | 562
+Table S7 trends, all | 01 : S7_all_trends | 2.03 ± 0.40
+Table S7 trends, CIMIS | 01 : S7_cimis_trends | 2.90 ± 0.79
+Table S7 trends, NOAA | 01 : S7_noaa_trends | 1.46 ± 0.37
+Table S7 usual share, all | 01 : S7_all_usual | 1.43 ± 0.54
+Table S7 usual share, CIMIS | 01 : S7_cimis_usual | 2.92 ± 1.07
+Table S7 usual share, NOAA | 01 : S7_noaa_usual | 0.81 ± 0.63
+Table S7 and variability, all | 01 : S7_all_usual_swing | 1.28 ± 0.61
+Table S7 and variability, CIMIS | 01 : S7_cimis_usual_swing | 3.04 ± 0.99
+Table S7 and variability, NOAA | 01 : S7_noaa_usual_swing | 0.37 ± 0.72
+S4 neighbors, CIMIS | 04 : neighbors_cimis | 3.52 ± 0.76
+S4 neighbors, NOAA | 04 : neighbors_noaa | 0.56 ± 0.83
+S4 paired gap | 04 : pair_gap | 1.22 ± 0.83
+S4 airports | 01 : airports | -0.32 ± 1.20
+S4 not in towns minus others | 04 : not_town_minus_others | 1.01 ± 0.88
+Table S8 farm | 04 : S8_farm | 0.76 ± 1.44
+Table S8 farm, next year | 04 : S8_farm_next_year | -0.59 ± 1.74
+Table S8 farm 300 m | 04 : S8_farm_300m | 0.67 ± 1.54
+Table S8 farm 300 m, next year | 04 : S8_farm_300m_next_year | -0.67 ± 1.88
+Table S8 farm 5 km | 04 : S8_farm_5km | 1.06 ± 1.48
+Table S8 farm 5 km, next year | 04 : S8_farm_5km_next_year | -0.05 ± 1.75
+Table S8 not in towns | 04 : S8_not_town | 1.59 ± 0.58
+Table S8 not in towns, next year | 04 : S8_not_town_next_year | 0.22 ± 0.60
+S4 split at documented changes, both | 04 : split_documented_both | 1.67 ± 0.42
+S4 network gap | 04 : gap | 2.14 ± 0.90
+S4 network gap, documented changes | 04 : gap_split_documented | 2.25 ± 0.88
+S4 stations with jumps | 04 : stations_with_jumps | 35
+S4 split at jumps, both | 04 : split_jumps_both | 1.88 ± 0.40
+S4 split at jumps, CIMIS | 04 : split_jumps_cimis | 2.64 ± 0.76
+S4 no jumps | 04 : no_jumps | 2.08 ± 0.50
+S5 largest warming, 10 km | 08 : largest_warming_10km | 1.0
+S5 largest warming, 25 km | 08 : largest_warming_25km | 1.3
+S5 albedo, cropped | 08 : albedo_cropped | 0.186
+S5 albedo, idle | 08 : albedo_idle | 0.194
+S5 surface warming, smoother | 08 : predicted_if_idle_is_smoother | 5.9
+S5 fall in evapotranspiration | 02 : et_fall_mm | -416 ± 29
+S5 over switch of idle fields | 08 : et_fall_over_field_swap | 1.6
+Table S9 540 m | 08 : budget_540m_warming | 1.1 [0.8, 1.6]
+Table S9 650 m | 08 : budget_650m_warming | 0.9 [0.7, 1.3]
+Table S9 1000 m | 08 : budget_1000m_warming | 0.6 [0.4, 0.9]
+Table S9 540 m, vapor | 08 : budget_540m_vapor | -0.08
+Table S9 650 m, vapor | 08 : budget_650m_vapor | -0.06
+Table S9 1000 m, vapor | 08 : budget_1000m_vapor | -0.04
+S6 pairs | 06 : nearest_pairs | 35
+~ S6 Pettitt, idling | 06 : pettitt_idle_p | 0.91
+~ S6 Pettitt, evapotranspiration | 06 : pettitt_et_p | 0.03
+S6 evapotranspiration after 2016 | 06 : et_change_after_2016_mm | 22
+~ S6 dry minus wet | 06 : nearest_tmax_dry_minus_wet | -0.03 [-0.17, 0.12]
+S6 yearly correlation | 06 : yearly_r | 0.25
+S6 yearly correlation, p | 06 : yearly_r_p | 0.34
+~ S6 after 2016 | 06 : after_2016_tmax | 0.16 [-0.13, 0.47]
+~ S6 pair slope | 06 : nearest_tmax_slope | 2.53 [0.92, 3.79]
+~ S6 pair slope, next year | 06 : nearest_tmax_next_year | -0.43 [-2.50, 0.70]
+~ S6 same network | 06 : same_network_tmax_slope | 2.14 [-0.32, 2.97]
+~ S6 squared term | 06 : curvature | -0.9 [-5.7, 11.0]
+~ S6 false threshold, low | 06 : false_threshold_10_year_baseline | 8 | 100
+~ S6 false threshold, high | 06 : false_threshold_40_year_baseline | 32 | 100
+Table S10 minimum 2017-2024 | 01 : tmin_2017_24 | 0.20 ± 0.84
+Table S10 Daymet | 02 : daymet_at_stations | 0.86 ± 0.25
+Table S10 heavy minus light, stations | 08 : heavy_minus_light_stations | 0.35 ± 0.93
+Table S10 heavy minus light, PRISM | 08 : heavy_minus_light_prism | 0.7 ± 1.5
+Table S10 night, July, next year | 03 : night_2km_7_next_year | 1.16 ± 0.47
+Table S10 calm minus windy | 03 : night_calm_minus_windy | 0.14 ± 0.72
+Table S10 within 0.5 km, next year | 07 : within_500m_next_year | 0.82 ± 0.32

@@ -1,0 +1,86 @@
+Lasting change in idling or evapotranspiration (Pettitt test)
+pettitt_idle_p                                                 0.908
+et_break_after_year                                         2016.000
+pettitt_et_p                                                   0.029
+et_change_after_2016_mm                                       22.168
+valley_idle_2008                                               0.165
+valley_idle_2009                                               0.178
+valley_idle_2010                                               0.155
+valley_idle_2011                                               0.121
+valley_idle_2012                                               0.141
+valley_idle_2013                                               0.139
+valley_idle_2014                                               0.180
+valley_idle_2015                                               0.194
+valley_idle_2016                                               0.178
+valley_idle_2017                                               0.152
+valley_idle_2018                                               0.152
+valley_idle_2019                                               0.134
+valley_idle_2020                                               0.155
+valley_idle_2021                                               0.175
+valley_idle_2022                                               0.207
+valley_idle_2023                                               0.126
+valley_idle_2024                                               0.161
+
+Dry minus wet years, and slopes within pairs
+nearest_pairs                                                 35.000, 11 stations
+nearest_tmean_dry_minus_wet                                   -0.063 [-0.174, 0.087]
+nearest_tmean_pair_effects                                     1.476 [0.528, 2.816]
+nearest_tmean_slope                                            2.212 [0.892, 3.580]
+nearest_tmean_next_year                                        0.335 [-1.396, 1.943]
+nearest_tmax_dry_minus_wet                                    -0.035 [-0.166, 0.117]
+nearest_tmax_pair_effects                                      2.195 [1.443, 3.045]
+nearest_tmax_slope                                             2.532 [0.922, 3.794]
+nearest_tmax_next_year                                        -0.428 [-2.500, 0.703]
+nearest_tmin_dry_minus_wet                                    -0.079 [-0.241, 0.110]
+nearest_tmin_pair_effects                                      0.644 [-1.013, 3.036]
+nearest_tmin_slope                                             1.733 [-0.344, 5.196]
+nearest_tmin_next_year                                         0.928 [-1.592, 4.458]
+clean_pairs                                                   35.000, 6 stations
+clean_tmean_dry_minus_wet                                     -0.005 [-0.218, 0.132]
+clean_tmean_pair_effects                                       1.669 [0.503, 2.479]
+clean_tmean_slope                                              2.318 [-0.014, 3.073]
+clean_tmean_next_year                                          0.579 [-0.957, 2.888]
+clean_tmax_dry_minus_wet                                      -0.020 [-0.226, 0.146]
+clean_tmax_pair_effects                                        1.833 [1.221, 2.838]
+clean_tmax_slope                                               3.086 [2.323, 4.058]
+clean_tmax_next_year                                          -0.402 [-1.986, 3.848]
+clean_tmin_dry_minus_wet                                       0.000 [-0.430, 0.163]
+clean_tmin_pair_effects                                        1.293 [-1.551, 3.011]
+clean_tmin_slope                                               1.237 [-3.218, 3.009]
+clean_tmin_next_year                                           1.188 [-1.357, 3.064]
+same_network_pairs                                            35.000, 11 stations
+same_network_tmean_dry_minus_wet                               0.030 [-0.123, 0.125]
+same_network_tmean_pair_effects                                1.509 [0.141, 2.544]
+same_network_tmean_slope                                       1.682 [0.023, 2.769]
+same_network_tmean_next_year                                   0.076 [-1.459, 3.280]
+same_network_tmax_dry_minus_wet                                0.004 [-0.187, 0.218]
+same_network_tmax_pair_effects                                 1.614 [0.731, 2.309]
+same_network_tmax_slope                                        2.139 [-0.325, 2.973]
+same_network_tmax_next_year                                   -0.567 [-1.817, 1.575]
+same_network_tmin_dry_minus_wet                                0.061 [-0.282, 0.250]
+same_network_tmin_pair_effects                                 1.282 [-0.954, 3.114]
+same_network_tmin_slope                                        1.060 [-0.815, 4.287]
+same_network_tmin_next_year                                    0.440 [-2.014, 4.839]
+15km_pairs                                                    37.000, 11 stations
+15km_tmean_dry_minus_wet                                      -0.057 [-0.204, 0.102]
+15km_tmean_pair_effects                                        0.992 [0.095, 2.329]
+15km_tmean_slope                                               1.579 [0.565, 3.366]
+15km_tmean_next_year                                          -0.581 [-1.656, 1.269]
+15km_tmax_dry_minus_wet                                        0.002 [-0.178, 0.185]
+15km_tmax_pair_effects                                         1.590 [0.551, 2.691]
+15km_tmax_slope                                                1.650 [0.556, 2.978]
+15km_tmax_next_year                                           -1.233 [-2.103, 0.114]
+15km_tmin_dry_minus_wet                                       -0.161 [-0.374, 0.054]
+15km_tmin_pair_effects                                         0.274 [-0.996, 2.482]
+15km_tmin_slope                                                1.696 [0.162, 4.417]
+15km_tmin_next_year                                           -0.034 [-1.618, 2.933]
+idling_dry_minus_wet_points                                    6.876
+yearly_r                                                       0.247
+yearly_r_p                                                     0.338
+after_2016_tmax                                                0.156 [-0.130, 0.468]
+curvature                                                     -0.891 [-5.697, 11.001]
+
+Threshold recipe applied to steady warming without a threshold
+false_threshold_10_year_baseline                               0.076
+false_threshold_27_year_baseline                               0.215
+false_threshold_40_year_baseline                               0.323

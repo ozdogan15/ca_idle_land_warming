@@ -1,0 +1,21 @@
+within_500m                                                    1.032 +- 0.306 [0.423, 1.641]  n=1193, 85 stations
+within_500m_next_year                                          0.821 +- 0.322 [0.180, 1.462]  n=1136, 85 stations
+stations_more0-10                                              0.307 +- 0.131 [0.047, 0.567]  n=1193, 85 stations
+stations_more10-20                                             0.101 +- 0.092 [-0.081, 0.283]  n=1193, 85 stations
+stations_more20-30                                            -0.014 +- 0.107 [-0.226, 0.199]  n=1193, 85 stations
+stations_more30-50                                            -0.008 +- 0.063 [-0.134, 0.117]  n=1193, 85 stations
+stations_within_10km_count                                    14.000
+stations_next_year_more0-10                                   -0.023 +- 0.147 [-0.317, 0.270]  n=1136, 85 stations
+stations_next_year_more10-20                                  -0.034 +- 0.116 [-0.265, 0.197]  n=1136, 85 stations
+stations_next_year_more20-30                                  -0.229 +- 0.114 [-0.457, -0.002]  n=1136, 85 stations
+stations_next_year_more30-50                                  -0.033 +- 0.070 [-0.173, 0.106]  n=1136, 85 stations
+stations_next_year_within_10km_count                          14.000
+prism_cells                                                  562.000
+prism_2008_24_more0-10                                         0.121 +- 0.059
+prism_2008_24_more10-20                                        0.094 +- 0.061
+prism_2008_24_more20-30                                        0.029 +- 0.051
+prism_2008_24_more30-50                                       -0.007 +- 0.048
+prism_2017_24_more0-10                                         0.217 +- 0.093
+prism_2017_24_more10-20                                        0.226 +- 0.100
+prism_2017_24_more20-30                                        0.205 +- 0.085
+prism_2017_24_more30-50                                        0.147 +- 0.055

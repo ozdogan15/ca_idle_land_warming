@@ -1,0 +1,14 @@
+offset_14                                                      0.577 +- 0.536 [-0.489, 1.642]  n=844, 76 stations
+offset_14_trends                                               0.665 +- 0.556 [-0.441, 1.772]  n=844, 76 stations
+offset_15                                                      0.559 +- 0.380 [-0.198, 1.316]  n=886, 76 stations
+offset_15_trends                                               0.470 +- 0.419 [-0.363, 1.303]  n=886, 76 stations
+offset_16                                                      0.407 +- 0.379 [-0.348, 1.162]  n=928, 76 stations
+offset_16_trends                                               0.122 +- 0.398 [-0.669, 0.914]  n=928, 76 stations
+offset_17                                                     -0.117 +- 0.387 [-0.887, 0.653]  n=969, 76 stations
+offset_17_trends                                              -0.298 +- 0.363 [-1.020, 0.424]  n=969, 76 stations
+offset_18                                                     -0.438 +- 0.398 [-1.230, 0.355]  n=937, 76 stations
+offset_18_trends                                              -0.338 +- 0.398 [-1.129, 0.454]  n=937, 76 stations
+offset_19                                                     -0.076 +- 0.445 [-0.963, 0.810]  n=901, 74 stations
+offset_19_trends                                               0.116 +- 0.448 [-0.775, 1.007]  n=901, 74 stations
+offset_20                                                     -0.351 +- 0.484 [-1.314, 0.612]  n=869, 72 stations
+offset_20_trends                                              -0.127 +- 0.525 [-1.172, 0.918]  n=869, 72 stations

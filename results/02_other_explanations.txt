@@ -1,0 +1,59 @@
+cells never more than 10% idle: 1228
+
+Table 2
+add_rangeland                                                  1.681 +- 0.441 [0.804, 2.558]  n=1193, 85 stations
+add_rain                                                       1.762 +- 0.441 [0.885, 2.640]  n=1193, 85 stations
+add_reanalysis                                                 1.781 +- 0.452 [0.881, 2.682]  n=1193, 85 stations
+add_remaining_crops                                            1.385 +- 0.453 [0.483, 2.286]  n=1182, 85 stations
+add_all                                                        1.427 +- 0.448 [0.536, 2.318]  n=1182, 85 stations
+add_all_2017_24                                                1.067 +- 0.728 [-0.381, 2.515]  n=490, 71 stations
+add_all_greenness                                             -0.050 +- 0.843 [-1.727, 1.627]  n=1193, 85 stations
+never_idled_stations                                           1.668 +- 0.557 [0.560, 2.777]  n=923, 66 stations
+add_never_idled_greenness                                      1.225 +- 0.583 [0.064, 2.385]  n=923, 66 stations
+add_never_idled_next_year                                     -0.667 +- 0.519 [-1.700, 0.366]  n=878, 66 stations
+
+Surface temperature, C per 100 points
+lst_all_cropland                                              17.771 +- 1.207 [15.369, 20.173]  n=1193, 85 stations
+lst_never_idled                                               11.736 +- 1.333 [9.084, 14.388]  n=923, 66 stations
+
+Water use
+r2_idle                                                        0.018
+r2_relative_water_use                                          0.040
+idle_given_water_use                                          -1.861 +- 0.923 [-3.697, -0.025]  n=1193, 85 stations
+et_fall_mm                                                  -416.375 +- 29.116 [-474.317, -358.434]  n=1193, 85 stations
+per_100_points_of_all_land                                     2.792 +- 0.733 [1.333, 4.251]  n=1193, 85 stations
+daymet_at_stations                                             0.862 +- 0.251 [0.362, 1.363]  n=1193, 85 stations
+
+Table S6: radius, on the 990 m grid; and idle land by April greenness
+S6_5_fixed                                                     1.061 +- 0.402 [0.260, 1.862]  n=982, 71 stations
+S6_10_fixed                                                    1.469 +- 0.477 [0.520, 2.419]  n=982, 71 stations
+S6_10_all                                                      1.391 +- 0.418 [0.558, 2.223]  n=1193, 85 stations
+S6_10_next                                                     0.006 +- 0.351 [-0.692, 0.704]  n=1136, 85 stations
+S6_10_per_swing                                                0.060
+S6_15_fixed                                                    1.841 +- 0.474 [0.896, 2.785]  n=982, 71 stations
+S6_15_all                                                      1.722 +- 0.444 [0.839, 2.606]  n=1193, 85 stations
+S6_15_next                                                     0.014 +- 0.445 [-0.871, 0.899]  n=1136, 85 stations
+S6_15_per_swing                                                0.061
+S6_20_fixed                                                    2.402 +- 0.594 [1.221, 3.583]  n=982, 71 stations
+S6_20_all                                                      2.286 +- 0.523 [1.245, 3.326]  n=1193, 85 stations
+S6_20_next                                                     0.125 +- 0.629 [-1.126, 1.377]  n=1136, 85 stations
+S6_20_per_swing                                                0.069
+S6_25_fixed                                                    2.687 +- 0.671 [1.353, 4.022]  n=982, 71 stations
+S6_25_all                                                      2.496 +- 0.583 [1.336, 3.656]  n=1193, 85 stations
+S6_25_next                                                     0.047 +- 0.722 [-1.389, 1.483]  n=1136, 85 stations
+S6_25_per_swing                                                0.067
+S6_40_fixed                                                    4.573 +- 1.059 [2.466, 6.680]  n=982, 71 stations
+S6_40_all                                                      4.235 +- 0.936 [2.371, 6.098]  n=1193, 85 stations
+S6_40_next                                                     0.481 +- 1.025 [-1.558, 2.519]  n=1136, 85 stations
+S6_40_per_swing                                                0.079
+S6_60_fixed                                                    6.413 +- 1.438 [3.552, 9.274]  n=982, 71 stations
+S6_60_all                                                      5.651 +- 1.378 [2.908, 8.394]  n=1193, 85 stations
+S6_60_next                                                     0.121 +- 1.598 [-3.059, 3.300]  n=1136, 85 stations
+S6_60_per_swing                                                0.072
+idle_green_in_april                                            1.644 +- 0.939 [-0.224, 3.513]  n=1193, 85 stations
+idle_bare_in_april                                             1.740 +- 0.448 [0.848, 2.632]  n=1193, 85 stations
+
+PRISM farmland cells (9 km), never-idled control
+prism_cells                                                  562.000
+prism_idle                                                     1.646 +- 0.299  n=448
+prism_add_never_idled                                          1.505 +- 0.273  n=448

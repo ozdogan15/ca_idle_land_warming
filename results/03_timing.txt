@@ -1,0 +1,162 @@
+switching_cells                                             1873.000
+By month, daily maximum; evaporation lost by an idle cell
+et_lost_4                                                      9.375
+month_4                                                       -0.411 +- 0.432 [-1.271, 0.450]  n=1239, 85 stations
+month_4_next_year                                             -0.514 +- 0.486 [-1.481, 0.452]  n=1180, 85 stations
+month_4_cimis                                                  0.536 +- 0.764 [-0.984, 2.057]  n=568, 42 stations
+month_4_noaa                                                  -0.940 +- 0.529 [-1.993, 0.113]  n=671, 43 stations
+et_lost_5                                                     34.494
+month_5                                                        0.295 +- 0.614 [-0.928, 1.517]  n=1233, 85 stations
+month_5_next_year                                             -0.712 +- 0.389 [-1.486, 0.061]  n=1175, 85 stations
+month_5_cimis                                                  1.700 +- 0.925 [-0.141, 3.542]  n=568, 42 stations
+month_5_noaa                                                  -0.504 +- 0.703 [-1.903, 0.895]  n=665, 43 stations
+et_lost_6                                                     76.277
+month_6                                                        0.655 +- 0.442 [-0.223, 1.534]  n=1232, 85 stations
+month_6_next_year                                             -0.253 +- 0.503 [-1.253, 0.747]  n=1173, 85 stations
+month_6_cimis                                                  2.029 +- 0.845 [0.347, 3.711]  n=567, 42 stations
+month_6_noaa                                                  -0.113 +- 0.520 [-1.147, 0.921]  n=665, 43 stations
+et_lost_7                                                    103.484
+month_7                                                        2.157 +- 0.551 [1.061, 3.254]  n=1236, 85 stations
+month_7_next_year                                             -0.064 +- 0.538 [-1.136, 1.007]  n=1179, 85 stations
+month_7_cimis                                                  2.891 +- 0.801 [1.297, 4.486]  n=563, 42 stations
+month_7_noaa                                                   1.763 +- 0.702 [0.367, 3.159]  n=673, 43 stations
+et_lost_8                                                     87.626
+month_8                                                        2.098 +- 0.533 [1.037, 3.159]  n=1239, 85 stations
+month_8_next_year                                              0.350 +- 0.430 [-0.506, 1.205]  n=1179, 85 stations
+month_8_cimis                                                  3.776 +- 0.825 [2.134, 5.418]  n=567, 42 stations
+month_8_noaa                                                   1.145 +- 0.646 [-0.139, 2.430]  n=672, 43 stations
+et_lost_9                                                     59.006
+month_9                                                        1.547 +- 0.454 [0.643, 2.451]  n=1242, 85 stations
+month_9_next_year                                              0.362 +- 0.416 [-0.467, 1.191]  n=1182, 85 stations
+month_9_cimis                                                  2.774 +- 0.691 [1.399, 4.148]  n=571, 42 stations
+month_9_noaa                                                   0.845 +- 0.511 [-0.171, 1.861]  n=671, 43 stations
+et_lost_10                                                    28.521
+month_10                                                       1.015 +- 0.497 [0.026, 2.004]  n=1232, 85 stations
+month_10_next_year                                            -0.222 +- 0.378 [-0.974, 0.529]  n=1174, 85 stations
+month_10_cimis                                                 2.539 +- 0.740 [1.067, 4.012]  n=563, 42 stations
+month_10_noaa                                                  0.159 +- 0.638 [-1.111, 1.429]  n=669, 43 stations
+
+Table S5: with rangeland greenness, spring greenness and rainfall
+S5_4_rangeland                                                -0.383 +- 0.427 [-1.234, 0.467]  n=1239, 85 stations
+S5_4_all                                                      -0.319 +- 0.450 [-1.215, 0.576]  n=1239, 85 stations
+S5_5_rangeland                                                 0.356 +- 0.611 [-0.860, 1.572]  n=1233, 85 stations
+S5_5_all                                                       0.372 +- 0.602 [-0.827, 1.571]  n=1233, 85 stations
+S5_6_rangeland                                                 0.649 +- 0.441 [-0.229, 1.528]  n=1232, 85 stations
+S5_6_all                                                       0.638 +- 0.443 [-0.243, 1.520]  n=1232, 85 stations
+S5_7_rangeland                                                 2.127 +- 0.548 [1.036, 3.218]  n=1236, 85 stations
+S5_7_all                                                       2.158 +- 0.545 [1.073, 3.242]  n=1236, 85 stations
+S5_8_rangeland                                                 2.090 +- 0.536 [1.023, 3.156]  n=1239, 85 stations
+S5_8_all                                                       2.077 +- 0.526 [1.031, 3.123]  n=1239, 85 stations
+S5_9_rangeland                                                 1.555 +- 0.448 [0.663, 2.447]  n=1242, 85 stations
+S5_9_all                                                       1.525 +- 0.430 [0.669, 2.381]  n=1242, 85 stations
+S5_10_rangeland                                                1.004 +- 0.508 [-0.007, 2.014]  n=1232, 85 stations
+S5_10_all                                                      0.983 +- 0.502 [-0.015, 1.981]  n=1232, 85 stations
+
+Nights: idle land within 2 km, same and following year
+night_2km_6_same                                               1.310 +- 0.591 [0.134, 2.485]  n=1217, 85 stations
+night_2km_6_next_year                                          1.326 +- 0.573 [0.185, 2.468]  n=1158, 85 stations
+night_2km_7_same                                               2.346 +- 0.557 [1.238, 3.454]  n=1231, 85 stations
+night_2km_7_next_year                                          1.165 +- 0.471 [0.227, 2.103]  n=1174, 85 stations
+night_2km_8_same                                               1.845 +- 0.487 [0.876, 2.813]  n=1233, 85 stations
+night_2km_8_next_year                                          1.067 +- 0.468 [0.136, 1.998]  n=1173, 85 stations
+night_calm_minus_windy                                         0.136 +- 0.723 [-1.302, 1.574]  n=515, 42 stations
+
+By hour at CIMIS stations (hour ending, Pacific Daylight Time)
+hour_2_temperature                                             1.333 +- 1.118 [-0.891, 3.558]  n=553, 42 stations
+hour_2_temperature_next_year                                  -0.489 +- 1.054 [-2.587, 1.609]  n=532, 42 stations
+hour_2_vapor                                                  -0.216 +- 0.107 [-0.428, -0.003]  n=556, 42 stations
+hour_2_vapor_next_year                                         0.077 +- 0.088 [-0.099, 0.252]  n=535, 42 stations
+hour_3_temperature                                             1.464 +- 0.993 [-0.512, 3.439]  n=555, 42 stations
+hour_3_temperature_next_year                                  -0.064 +- 0.992 [-2.038, 1.910]  n=534, 42 stations
+hour_3_vapor                                                  -0.211 +- 0.110 [-0.429, 0.008]  n=556, 42 stations
+hour_3_vapor_next_year                                         0.059 +- 0.085 [-0.111, 0.229]  n=535, 42 stations
+hour_4_temperature                                             1.526 +- 0.951 [-0.366, 3.419]  n=555, 42 stations
+hour_4_temperature_next_year                                   0.052 +- 0.952 [-1.842, 1.946]  n=534, 42 stations
+hour_4_vapor                                                  -0.227 +- 0.108 [-0.440, -0.013]  n=556, 42 stations
+hour_4_vapor_next_year                                         0.046 +- 0.082 [-0.117, 0.208]  n=535, 42 stations
+hour_5_temperature                                             1.336 +- 0.934 [-0.523, 3.195]  n=555, 42 stations
+hour_5_temperature_next_year                                   0.085 +- 0.917 [-1.741, 1.910]  n=534, 42 stations
+hour_5_vapor                                                  -0.244 +- 0.115 [-0.472, -0.015]  n=553, 42 stations
+hour_5_vapor_next_year                                         0.002 +- 0.087 [-0.171, 0.175]  n=532, 42 stations
+hour_6_temperature                                             1.244 +- 0.923 [-0.593, 3.082]  n=555, 42 stations
+hour_6_temperature_next_year                                   0.207 +- 0.935 [-1.653, 2.068]  n=534, 42 stations
+hour_6_vapor                                                  -0.262 +- 0.118 [-0.497, -0.027]  n=553, 42 stations
+hour_6_vapor_next_year                                        -0.027 +- 0.091 [-0.208, 0.153]  n=532, 42 stations
+hour_7_temperature                                             1.160 +- 0.982 [-0.794, 3.114]  n=554, 42 stations
+hour_7_temperature_next_year                                  -0.295 +- 0.949 [-2.184, 1.594]  n=533, 42 stations
+hour_7_vapor                                                  -0.276 +- 0.126 [-0.526, -0.026]  n=552, 42 stations
+hour_7_vapor_next_year                                        -0.037 +- 0.105 [-0.246, 0.173]  n=531, 42 stations
+hour_8_temperature                                             0.976 +- 0.810 [-0.636, 2.587]  n=555, 42 stations
+hour_8_temperature_next_year                                  -0.600 +- 0.791 [-2.175, 0.975]  n=534, 42 stations
+hour_8_vapor                                                  -0.203 +- 0.112 [-0.426, 0.021]  n=554, 42 stations
+hour_8_vapor_next_year                                         0.030 +- 0.094 [-0.157, 0.217]  n=533, 42 stations
+hour_9_temperature                                             1.012 +- 0.589 [-0.160, 2.184]  n=555, 42 stations
+hour_9_temperature_next_year                                  -0.515 +- 0.563 [-1.636, 0.606]  n=534, 42 stations
+hour_9_vapor                                                  -0.179 +- 0.106 [-0.389, 0.031]  n=555, 42 stations
+hour_9_vapor_next_year                                         0.053 +- 0.089 [-0.124, 0.230]  n=534, 42 stations
+hour_10_temperature                                            1.472 +- 0.534 [0.409, 2.535]  n=555, 42 stations
+hour_10_temperature_next_year                                 -0.432 +- 0.533 [-1.493, 0.630]  n=534, 42 stations
+hour_10_vapor                                                 -0.232 +- 0.106 [-0.443, -0.022]  n=555, 42 stations
+hour_10_vapor_next_year                                        0.069 +- 0.092 [-0.115, 0.253]  n=534, 42 stations
+hour_11_temperature                                            1.833 +- 0.521 [0.798, 2.869]  n=555, 42 stations
+hour_11_temperature_next_year                                 -0.517 +- 0.569 [-1.650, 0.616]  n=534, 42 stations
+hour_11_vapor                                                 -0.326 +- 0.116 [-0.556, -0.096]  n=555, 42 stations
+hour_11_vapor_next_year                                        0.058 +- 0.101 [-0.143, 0.259]  n=534, 42 stations
+hour_12_temperature                                            1.925 +- 0.578 [0.775, 3.076]  n=555, 42 stations
+hour_12_temperature_next_year                                 -0.498 +- 0.621 [-1.734, 0.737]  n=534, 42 stations
+hour_12_vapor                                                 -0.395 +- 0.133 [-0.658, -0.131]  n=555, 42 stations
+hour_12_vapor_next_year                                        0.051 +- 0.110 [-0.167, 0.270]  n=534, 42 stations
+hour_13_temperature                                            2.115 +- 0.645 [0.831, 3.398]  n=555, 42 stations
+hour_13_temperature_next_year                                 -0.323 +- 0.662 [-1.639, 0.994]  n=534, 42 stations
+hour_13_vapor                                                 -0.432 +- 0.141 [-0.714, -0.151]  n=555, 42 stations
+hour_13_vapor_next_year                                        0.050 +- 0.115 [-0.178, 0.278]  n=534, 42 stations
+hour_14_temperature                                            2.380 +- 0.680 [1.028, 3.733]  n=555, 42 stations
+hour_14_temperature_next_year                                 -0.236 +- 0.627 [-1.484, 1.011]  n=534, 42 stations
+hour_14_vapor                                                 -0.490 +- 0.152 [-0.791, -0.188]  n=555, 42 stations
+hour_14_vapor_next_year                                        0.063 +- 0.120 [-0.175, 0.302]  n=534, 42 stations
+hour_15_temperature                                            2.676 +- 0.693 [1.298, 4.054]  n=555, 42 stations
+hour_15_temperature_next_year                                 -0.145 +- 0.631 [-1.400, 1.111]  n=534, 42 stations
+hour_15_vapor                                                 -0.563 +- 0.163 [-0.887, -0.238]  n=555, 42 stations
+hour_15_vapor_next_year                                        0.021 +- 0.130 [-0.238, 0.280]  n=534, 42 stations
+hour_16_temperature                                            2.851 +- 0.700 [1.459, 4.243]  n=555, 42 stations
+hour_16_temperature_next_year                                 -0.104 +- 0.621 [-1.341, 1.132]  n=534, 42 stations
+hour_16_vapor                                                 -0.631 +- 0.170 [-0.970, -0.292]  n=555, 42 stations
+hour_16_vapor_next_year                                        0.000 +- 0.136 [-0.270, 0.271]  n=534, 42 stations
+hour_17_temperature                                            2.771 +- 0.708 [1.363, 4.180]  n=555, 42 stations
+hour_17_temperature_next_year                                 -0.064 +- 0.609 [-1.276, 1.148]  n=534, 42 stations
+hour_17_vapor                                                 -0.652 +- 0.162 [-0.974, -0.330]  n=555, 42 stations
+hour_17_vapor_next_year                                        0.013 +- 0.138 [-0.261, 0.287]  n=534, 42 stations
+hour_18_temperature                                            2.496 +- 0.749 [1.006, 3.986]  n=555, 42 stations
+hour_18_temperature_next_year                                 -0.053 +- 0.670 [-1.387, 1.281]  n=534, 42 stations
+hour_18_vapor                                                 -0.598 +- 0.152 [-0.900, -0.295]  n=555, 42 stations
+hour_18_vapor_next_year                                        0.014 +- 0.139 [-0.262, 0.290]  n=534, 42 stations
+hour_19_temperature                                            1.858 +- 0.812 [0.241, 3.474]  n=555, 42 stations
+hour_19_temperature_next_year                                 -0.202 +- 0.833 [-1.860, 1.456]  n=534, 42 stations
+hour_19_vapor                                                 -0.583 +- 0.154 [-0.890, -0.277]  n=555, 42 stations
+hour_19_vapor_next_year                                        0.014 +- 0.136 [-0.257, 0.285]  n=534, 42 stations
+hour_20_temperature                                            1.631 +- 0.925 [-0.210, 3.472]  n=555, 42 stations
+hour_20_temperature_next_year                                 -0.169 +- 1.066 [-2.290, 1.951]  n=534, 42 stations
+hour_20_vapor                                                 -0.543 +- 0.135 [-0.811, -0.275]  n=556, 42 stations
+hour_20_vapor_next_year                                       -0.021 +- 0.119 [-0.258, 0.215]  n=535, 42 stations
+hour_21_temperature                                            2.418 +- 1.113 [0.204, 4.632]  n=556, 42 stations
+hour_21_temperature_next_year                                  0.297 +- 1.201 [-2.092, 2.686]  n=535, 42 stations
+hour_21_vapor                                                 -0.502 +- 0.129 [-0.759, -0.245]  n=556, 42 stations
+hour_21_vapor_next_year                                       -0.057 +- 0.110 [-0.276, 0.163]  n=535, 42 stations
+hour_22_temperature                                            2.590 +- 1.100 [0.401, 4.779]  n=556, 42 stations
+hour_22_temperature_next_year                                  0.241 +- 1.151 [-2.050, 2.533]  n=535, 42 stations
+hour_22_vapor                                                 -0.408 +- 0.137 [-0.681, -0.134]  n=556, 42 stations
+hour_22_vapor_next_year                                        0.012 +- 0.115 [-0.216, 0.241]  n=535, 42 stations
+hour_23_temperature                                            2.054 +- 1.070 [-0.076, 4.184]  n=556, 42 stations
+hour_23_temperature_next_year                                 -0.163 +- 1.048 [-2.249, 1.922]  n=535, 42 stations
+hour_23_vapor                                                 -0.297 +- 0.127 [-0.549, -0.044]  n=556, 42 stations
+hour_23_vapor_next_year                                        0.062 +- 0.111 [-0.159, 0.283]  n=535, 42 stations
+hour_24_temperature                                            0.889 +- 1.449 [-1.993, 3.772]  n=555, 42 stations
+hour_24_temperature_next_year                                 -0.833 +- 1.260 [-3.341, 1.675]  n=534, 42 stations
+hour_24_vapor                                                 -0.196 +- 0.137 [-0.469, 0.078]  n=556, 42 stations
+hour_24_vapor_next_year                                        0.099 +- 0.127 [-0.154, 0.353]  n=535, 42 stations
+hour_25_temperature                                            0.997 +- 1.242 [-1.475, 3.469]  n=553, 42 stations
+hour_25_temperature_next_year                                 -0.866 +- 1.172 [-3.198, 1.465]  n=532, 42 stations
+hour_25_vapor                                                 -0.201 +- 0.115 [-0.431, 0.028]  n=556, 42 stations
+hour_25_vapor_next_year                                        0.089 +- 0.104 [-0.117, 0.295]  n=535, 42 stations
+hour_of_peak_temperature                                      16.000
+hour_of_peak_drying                                           17.000

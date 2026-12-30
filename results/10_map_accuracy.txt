@@ -1,0 +1,29 @@
+nasa_2015_agreement                                            0.921  n=3750
+nasa_2015_found                                                0.826
+nasa_2015_correct                                              0.890
+nasa_2015_irrigated_agreement                                  0.924  n=3068
+nasa_2015_irrigated_found                                      0.769
+nasa_2015_irrigated_correct                                    0.857
+nasa_2011_agreement                                            0.940  n=3750
+nasa_2011_found                                                0.885
+nasa_2011_correct                                              0.837
+nasa_2011_irrigated_agreement                                  0.947  n=3068
+nasa_2011_irrigated_found                                      0.863
+nasa_2011_irrigated_correct                                    0.747
+state_2014_agreement                                           0.913  n=3200
+state_2014_found                                               0.886
+state_2014_correct                                             0.669
+state_2014_irrigated_agreement                                 0.913  n=2818
+state_2014_irrigated_found                                     0.842
+state_2014_irrigated_correct                                   0.611
+state_2022_agreement                                           0.911  n=3257
+state_2022_found                                               0.873
+state_2022_correct                                             0.734
+state_2022_irrigated_agreement                                 0.914  n=2841
+state_2022_irrigated_found                                     0.854
+state_2022_irrigated_correct                                   0.684
+cdl_agreement_min                                              0.777
+cdl_agreement_max                                              0.831
+cdl_fallow_among_mapped_idle_min                               0.157
+cdl_fallow_among_mapped_idle_max                               0.489
+largest_change_from_ndvi_adjustment                            0.006
